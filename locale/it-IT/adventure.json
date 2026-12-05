@@ -1,0 +1,154 @@
+{
+ "title": "Il mantello dell'oscurità",
+ "names": [
+  "mantello dell'oscurità",
+  "il mantello dell'oscurità",
+  "il teatro dell'opera"
+ ],
+ "about": "Una minuscola avventura in un teatro dell'opera: il primo esempio classico di narrativa interattiva, da Cloak of Darkness di Roger Firth.",
+ "intro": [
+  "Corri nella piovosa notte di novembre e sei felice di vedere le luci del teatro dell'opera.",
+  "Strano che non ci sia nessun altro, ma non sei venuto fin qui per ammirare il tempo."
+ ],
+ "win": [
+  "Hai vinto!",
+  "Il teatro è silenzioso, la segatura è liscia e, da qualche parte, un mantello di velluto aspetta paziente sul suo gancio."
+ ],
+ "rooms": {
+  "foyer": {
+   "name": "il foyer",
+   "names": [
+    "foyer",
+    "il foyer",
+    "il foyer del teatro",
+    "l'atrio"
+   ],
+   "description": "Un ampio atrio, splendidamente decorato in rosso e oro, con lampadari scintillanti sopra di te."
+  },
+  "cloakroom": {
+   "name": "il guardaroba",
+   "names": [
+    "guardaroba",
+    "il guardaroba"
+   ],
+   "description": "Le pareti di questa stanzetta un tempo erano piene di ganci, ma ora ne resta uno solo."
+  },
+  "bar": {
+   "name": "il bar",
+   "names": [
+    "bar",
+    "il bar"
+   ],
+   "description": "Il bar, molto più rozzo di quanto penseresti dopo lo splendore del foyer."
+  },
+  "street": {
+   "name": "la strada",
+   "names": [
+    "strada"
+   ],
+   "description": "La strada piovosa."
+  },
+  "end": {
+   "name": "la fine",
+   "names": [
+    "fine"
+   ],
+   "description": "Fine."
+  }
+ },
+ "items": {
+  "cloak": {
+   "name": "il mantello",
+   "names": [
+    "mantello",
+    "il mantello",
+    "il mantello di velluto",
+    "il mio mantello"
+   ],
+   "description": "Un bel mantello di velluto bordato di raso, un po' spruzzato di pioggia. È così nero che sembra quasi risucchiare la luce dalla stanza."
+  },
+  "hook": {
+   "name": "il gancio",
+   "names": [
+    "gancio",
+    "il gancio",
+    "l'appendiabiti"
+   ],
+   "here": "Un piccolo gancio d'ottone è avvitato al muro.",
+   "description": "Solo un piccolo gancio d'ottone avvitato al muro."
+  },
+  "hung": {
+   "name": "il mantello sul gancio",
+   "names": [
+    "il mantello sul gancio"
+   ],
+   "here": "Il tuo mantello di velluto è appeso al gancio.",
+   "description": "Il tuo mantello di velluto è appeso al gancio e assorbe la luce in silenzio."
+  },
+  "message": {
+   "name": "il messaggio",
+   "names": [
+    "messaggio",
+    "il messaggio",
+    "la segatura",
+    "segatura",
+    "il pavimento"
+   ],
+   "here": "Sembra che ci sia una specie di messaggio scarabocchiato nella segatura sul pavimento.",
+   "description": "Parole scritte nella segatura."
+  }
+ },
+ "exits": {
+  "foyer.cloakroom": {
+   "names": [
+    "ovest",
+    "a ovest"
+   ],
+   "here": "Una porta conduce a ovest, al guardaroba."
+  },
+  "foyer.bar": {
+   "names": [
+    "sud",
+    "a sud"
+   ],
+   "here": "Una porta conduce a sud, al bar."
+  },
+  "foyer.street": {
+   "names": [
+    "nord",
+    "a nord",
+    "fuori",
+    "l'ingresso"
+   ],
+   "here": "L'ingresso dalla strada è a nord."
+  },
+  "cloakroom.foyer": {
+   "names": [
+    "est",
+    "a est",
+    "indietro"
+   ],
+   "here": "La strada per tornare al foyer è a est."
+  },
+  "bar.foyer": {
+   "names": [
+    "nord",
+    "a nord",
+    "indietro"
+   ],
+   "here": "Il foyer è di nuovo a nord."
+  }
+ },
+ "flags": {},
+ "say": {
+  "street_shut": "Sei appena arrivato e, per giunta, il tempo fuori sembra peggiorare.",
+  "bar_dark": "Là dentro è buio pesto. Inciamperesti soltanto nel buio, e potresti rovinare qualcosa.",
+  "cloak_hung": "Appendi il mantello di velluto al gancio. Subito tutto il teatro sembra un po' più luminoso.",
+  "cloak_where": "Questo non è un posto dove lasciare in giro un bel mantello.",
+  "message_read": "Il messaggio, scritto con cura nella segatura, dice…",
+  "hint_dark": "L'oscurità sembra attaccarsi al tuo mantello.",
+  "hint_hang": "C'è un posto dove lasciare un mantello?",
+  "hint_hook": "Nel guardaroba, di': appendi il mantello al gancio.",
+  "hint_bar": "Ora vai al bar e leggi il messaggio nella segatura."
+ }
+}

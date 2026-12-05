@@ -1,0 +1,100 @@
+{
+ "ca-ES": [
+  "ves cap a l'oest",
+  "penja la capa al penjador",
+  "ves cap a l'est",
+  "ves cap al sud",
+  "llegeix el missatge"
+ ],
+ "da-DK": [
+  "gå vest",
+  "hæng kappen på knagen",
+  "gå øst",
+  "gå syd",
+  "læs beskeden"
+ ],
+ "de-DE": [
+  "geh nach westen",
+  "häng den mantel an den haken",
+  "geh nach osten",
+  "geh nach süden",
+  "lies die nachricht"
+ ],
+ "en-US": [
+  "go west",
+  "hang the cloak on the hook",
+  "go east",
+  "go south",
+  "read the message"
+ ],
+ "es-ES": [
+  "ve al oeste",
+  "cuelga la capa en el gancho",
+  "ve al este",
+  "ve al sur",
+  "lee el mensaje"
+ ],
+ "eu-ES": [
+  "joan mendebaldera",
+  "zintzilikatu kapa esekigailuan",
+  "joan ekialdera",
+  "joan hegoaldera",
+  "irakurri mezua"
+ ],
+ "fr-FR": [
+  "va vers l'ouest",
+  "accroche la cape à la patère",
+  "va vers l'est",
+  "va vers le sud",
+  "lis le message"
+ ],
+ "gl-ES": [
+  "vai cara ao oeste",
+  "colga a capa no colgadoiro",
+  "vai cara ao leste",
+  "vai cara ao sur",
+  "le a mensaxe"
+ ],
+ "it-IT": [
+  "vai a ovest",
+  "appendi il mantello al gancio",
+  "vai a est",
+  "vai a sud",
+  "leggi il messaggio"
+ ],
+ "nb-NO": [
+  "gå vest",
+  "heng kappen på knaggen",
+  "gå øst",
+  "gå sør",
+  "les beskjeden"
+ ],
+ "nl-NL": [
+  "ga naar het westen",
+  "hang de mantel aan de haak",
+  "ga naar het oosten",
+  "ga naar het zuiden",
+  "lees de boodschap"
+ ],
+ "pt-BR": [
+  "vá para oeste",
+  "pendure a capa no gancho",
+  "vá para leste",
+  "vá para sul",
+  "leia a mensagem"
+ ],
+ "pt-PT": [
+  "vai para oeste",
+  "pendura a capa no cabide",
+  "vai para este",
+  "vai para sul",
+  "lê a mensagem"
+ ],
+ "sv-SE": [
+  "gå väster",
+  "häng kappan på kroken",
+  "gå öster",
+  "gå söder",
+  "läs meddelandet"
+ ]
+}

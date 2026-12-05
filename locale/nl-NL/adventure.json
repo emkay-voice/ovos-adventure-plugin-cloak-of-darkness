@@ -1,0 +1,153 @@
+{
+ "title": "De mantel van duisternis",
+ "names": [
+  "mantel van duisternis",
+  "de mantel van duisternis",
+  "het operagebouw"
+ ],
+ "about": "Een piepklein avontuur in een operagebouw – het klassieke eerste voorbeeld van interactieve fictie, naar Cloak of Darkness van Roger Firth.",
+ "intro": [
+  "Je haast je door de regenachtige novembernacht en bent blij de heldere lichten van het operagebouw te zien.",
+  "Vreemd dat er verder niemand is – maar je bent niet helemaal hierheen gekomen om het weer te bewonderen."
+ ],
+ "win": [
+  "Je hebt gewonnen!",
+  "Het operagebouw is stil, het zaagsel ligt glad – en ergens hangt een fluwelen mantel geduldig aan zijn haak."
+ ],
+ "rooms": {
+  "foyer": {
+   "name": "de foyer",
+   "names": [
+    "foyer",
+    "de foyer",
+    "de foyer van het operagebouw",
+    "de hal"
+   ],
+   "description": "Een ruime hal, prachtig versierd in rood en goud, met schitterende kroonluchters boven je."
+  },
+  "cloakroom": {
+   "name": "de garderobe",
+   "names": [
+    "garderobe",
+    "de garderobe"
+   ],
+   "description": "De muren van dit kleine kamertje hingen ooit vol haken, maar nu is er nog maar één over."
+  },
+  "bar": {
+   "name": "de bar",
+   "names": [
+    "bar",
+    "de bar"
+   ],
+   "description": "De bar, veel ruiger dan je na de pracht van de foyer zou denken."
+  },
+  "street": {
+   "name": "de straat",
+   "names": [
+    "straat"
+   ],
+   "description": "De regenachtige straat."
+  },
+  "end": {
+   "name": "het einde",
+   "names": [
+    "einde"
+   ],
+   "description": "Einde."
+  }
+ },
+ "items": {
+  "cloak": {
+   "name": "de mantel",
+   "names": [
+    "mantel",
+    "de fluwelen mantel",
+    "mijn mantel"
+   ],
+   "description": "Een mooie mantel van fluweel met satijnen rand, een beetje bespat met regendruppels. Hij is zo diep zwart dat hij bijna het licht uit de kamer lijkt te zuigen."
+  },
+  "hook": {
+   "name": "de haak",
+   "names": [
+    "haak",
+    "de koperen haak",
+    "kapstok"
+   ],
+   "here": "Er is een kleine koperen haak aan de muur geschroefd.",
+   "description": "Gewoon een kleine koperen haak, aan de muur geschroefd."
+  },
+  "hung": {
+   "name": "de mantel aan de haak",
+   "names": [
+    "de mantel aan de haak"
+   ],
+   "here": "Je fluwelen mantel hangt aan de haak.",
+   "description": "Je fluwelen mantel hangt aan de haak en zuigt stilletjes het licht op."
+  },
+  "message": {
+   "name": "de boodschap",
+   "names": [
+    "boodschap",
+    "de boodschap",
+    "het zaagsel",
+    "zaagsel",
+    "de vloer"
+   ],
+   "here": "Er lijkt een soort boodschap in het zaagsel op de vloer gekrabbeld te staan.",
+   "description": "Woorden, geschreven in het zaagsel."
+  }
+ },
+ "exits": {
+  "foyer.cloakroom": {
+   "names": [
+    "west",
+    "naar het westen"
+   ],
+   "here": "Een deuropening leidt naar het westen, naar de garderobe."
+  },
+  "foyer.bar": {
+   "names": [
+    "zuid",
+    "naar het zuiden"
+   ],
+   "here": "Een deuropening leidt naar het zuiden, naar de bar."
+  },
+  "foyer.street": {
+   "names": [
+    "noord",
+    "naar het noorden",
+    "naar buiten",
+    "de ingang"
+   ],
+   "here": "De ingang vanaf de straat is in het noorden."
+  },
+  "cloakroom.foyer": {
+   "names": [
+    "oost",
+    "naar het oosten",
+    "terug"
+   ],
+   "here": "De weg terug naar de foyer is in het oosten."
+  },
+  "bar.foyer": {
+   "names": [
+    "noord",
+    "naar het noorden",
+    "terug"
+   ],
+   "here": "De foyer ligt terug in het noorden."
+  }
+ },
+ "flags": {},
+ "say": {
+  "street_shut": "Je bent er net, en bovendien lijkt het weer buiten slechter te worden.",
+  "bar_dark": "Het is daar pikdonker. Je zou alleen maar rondstrompelen in het donker – en misschien iets verstoren.",
+  "cloak_hung": "Je hangt de fluwelen mantel aan de haak. Meteen lijkt het hele operagebouw wat lichter.",
+  "cloak_where": "Dit is geen plek om een mooie mantel te laten slingeren.",
+  "message_read": "De boodschap, netjes in het zaagsel geschreven, luidt …",
+  "hint_dark": "De duisternis lijkt aan je mantel te kleven.",
+  "hint_hang": "Is er ergens een plek om een mantel te laten?",
+  "hint_hook": "Zeg in de garderobe: hang de mantel aan de haak.",
+  "hint_bar": "Ga nu naar de bar en lees de boodschap in het zaagsel."
+ }
+}

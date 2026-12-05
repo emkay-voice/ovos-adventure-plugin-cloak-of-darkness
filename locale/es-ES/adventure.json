@@ -1,0 +1,154 @@
+{
+ "title": "La capa de oscuridad",
+ "names": [
+  "capa de oscuridad",
+  "la capa de oscuridad",
+  "el teatro de la ópera"
+ ],
+ "about": "Una aventura diminuta en un teatro de la ópera: el primer ejemplo clásico de ficción interactiva, según Cloak of Darkness de Roger Firth.",
+ "intro": [
+  "Corres por la lluviosa noche de noviembre y te alegra ver las luces brillantes del teatro de la ópera.",
+  "Qué raro que no haya nadie más, pero no has venido hasta aquí para admirar el tiempo."
+ ],
+ "win": [
+  "¡Has ganado!",
+  "El teatro está en silencio, el serrín está liso y, en algún lugar, una capa de terciopelo espera paciente en su gancho."
+ ],
+ "rooms": {
+  "foyer": {
+   "name": "el vestíbulo",
+   "names": [
+    "vestíbulo",
+    "el vestíbulo",
+    "el vestíbulo de la ópera",
+    "el salón"
+   ],
+   "description": "Un amplio salón, espléndidamente decorado en rojo y oro, con relucientes lámparas de araña sobre ti."
+  },
+  "cloakroom": {
+   "name": "el guardarropa",
+   "names": [
+    "guardarropa",
+    "el guardarropa"
+   ],
+   "description": "Las paredes de este cuartito estuvieron llenas de ganchos, pero ahora solo queda uno."
+  },
+  "bar": {
+   "name": "el bar",
+   "names": [
+    "bar",
+    "el bar"
+   ],
+   "description": "El bar, mucho más tosco de lo que esperarías tras el esplendor del vestíbulo."
+  },
+  "street": {
+   "name": "la calle",
+   "names": [
+    "calle"
+   ],
+   "description": "La calle lluviosa."
+  },
+  "end": {
+   "name": "el final",
+   "names": [
+    "final"
+   ],
+   "description": "Fin."
+  }
+ },
+ "items": {
+  "cloak": {
+   "name": "la capa",
+   "names": [
+    "capa",
+    "la capa",
+    "la capa de terciopelo",
+    "mi capa"
+   ],
+   "description": "Una bonita capa de terciopelo ribeteada de satén, un poco salpicada de lluvia. Es tan negra que casi parece absorber la luz de la habitación."
+  },
+  "hook": {
+   "name": "el gancho",
+   "names": [
+    "gancho",
+    "el gancho",
+    "el colgador"
+   ],
+   "here": "Hay un pequeño gancho de latón atornillado a la pared.",
+   "description": "Solo un pequeño gancho de latón atornillado a la pared."
+  },
+  "hung": {
+   "name": "la capa en el gancho",
+   "names": [
+    "la capa en el gancho"
+   ],
+   "here": "Tu capa de terciopelo cuelga del gancho.",
+   "description": "Tu capa de terciopelo cuelga del gancho y absorbe la luz en silencio."
+  },
+  "message": {
+   "name": "el mensaje",
+   "names": [
+    "mensaje",
+    "el mensaje",
+    "el serrín",
+    "serrín",
+    "el suelo"
+   ],
+   "here": "Parece que hay una especie de mensaje garabateado en el serrín del suelo.",
+   "description": "Palabras escritas en el serrín."
+  }
+ },
+ "exits": {
+  "foyer.cloakroom": {
+   "names": [
+    "oeste",
+    "al oeste"
+   ],
+   "here": "Una puerta lleva al oeste, al guardarropa."
+  },
+  "foyer.bar": {
+   "names": [
+    "sur",
+    "al sur"
+   ],
+   "here": "Una puerta lleva al sur, al bar."
+  },
+  "foyer.street": {
+   "names": [
+    "norte",
+    "al norte",
+    "fuera",
+    "la entrada"
+   ],
+   "here": "La entrada desde la calle está al norte."
+  },
+  "cloakroom.foyer": {
+   "names": [
+    "este",
+    "al este",
+    "atrás"
+   ],
+   "here": "El camino de vuelta al vestíbulo está al este."
+  },
+  "bar.foyer": {
+   "names": [
+    "norte",
+    "al norte",
+    "atrás"
+   ],
+   "here": "El vestíbulo queda al norte."
+  }
+ },
+ "flags": {},
+ "say": {
+  "street_shut": "Acabas de llegar y, además, el tiempo fuera parece empeorar.",
+  "bar_dark": "Ahí dentro está oscuro como boca de lobo. Solo tropezarías en la oscuridad y podrías estropear algo.",
+  "cloak_hung": "Cuelgas la capa de terciopelo en el gancho. Enseguida todo el teatro parece un poco más luminoso.",
+  "cloak_where": "Este no es sitio para dejar tirada una capa tan fina.",
+  "message_read": "El mensaje, escrito con cuidado en el serrín, dice…",
+  "hint_dark": "La oscuridad parece pegarse a tu capa.",
+  "hint_hang": "¿Hay algún sitio donde dejar una capa?",
+  "hint_hook": "En el guardarropa, di: cuelga la capa en el gancho.",
+  "hint_bar": "Ahora ve al bar y lee el mensaje en el serrín."
+ }
+}

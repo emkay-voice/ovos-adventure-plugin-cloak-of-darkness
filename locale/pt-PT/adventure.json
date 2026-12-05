@@ -1,0 +1,153 @@
+{
+ "title": "A capa da escuridão",
+ "names": [
+  "capa da escuridão",
+  "a capa da escuridão",
+  "o teatro da ópera"
+ ],
+ "about": "Uma aventura minúscula num teatro de ópera – o primeiro exemplo clássico de ficção interativa, segundo Cloak of Darkness de Roger Firth.",
+ "intro": [
+  "Corres pela noite chuvosa de novembro e ficas contente por ver as luzes do teatro da ópera.",
+  "Estranho não haver mais ninguém – mas não vieste até aqui para admirar o tempo."
+ ],
+ "win": [
+  "Ganhaste!",
+  "O teatro está em silêncio, a serradura está lisa – e, algures, uma capa de veludo espera paciente no seu cabide."
+ ],
+ "rooms": {
+  "foyer": {
+   "name": "o átrio",
+   "names": [
+    "átrio",
+    "o átrio",
+    "o hall"
+   ],
+   "description": "Um amplo salão, esplendidamente decorado a vermelho e dourado, com lustres cintilantes por cima de ti."
+  },
+  "cloakroom": {
+   "name": "o bengaleiro",
+   "names": [
+    "bengaleiro",
+    "o bengaleiro"
+   ],
+   "description": "As paredes desta salinha já estiveram cheias de cabides, mas agora só resta um."
+  },
+  "bar": {
+   "name": "o bar",
+   "names": [
+    "bar",
+    "o bar"
+   ],
+   "description": "O bar, muito mais rústico do que se imaginaria depois do esplendor do átrio."
+  },
+  "street": {
+   "name": "a rua",
+   "names": [
+    "rua"
+   ],
+   "description": "A rua chuvosa."
+  },
+  "end": {
+   "name": "o fim",
+   "names": [
+    "fim"
+   ],
+   "description": "Fim."
+  }
+ },
+ "items": {
+  "cloak": {
+   "name": "a capa",
+   "names": [
+    "capa",
+    "a capa",
+    "a capa de veludo",
+    "a minha capa"
+   ],
+   "description": "Uma bela capa de veludo debruada de cetim, um pouco salpicada de chuva. É tão negra que quase parece sugar a luz da sala."
+  },
+  "hook": {
+   "name": "o cabide",
+   "names": [
+    "cabide",
+    "o cabide",
+    "o gancho"
+   ],
+   "here": "Um pequeno cabide de latão está aparafusado à parede.",
+   "description": "Só um pequeno cabide de latão aparafusado à parede."
+  },
+  "hung": {
+   "name": "a capa no cabide",
+   "names": [
+    "a capa no cabide"
+   ],
+   "here": "A tua capa de veludo está pendurada no cabide.",
+   "description": "A tua capa de veludo está pendurada no cabide, a absorver a luz em silêncio."
+  },
+  "message": {
+   "name": "a mensagem",
+   "names": [
+    "mensagem",
+    "a mensagem",
+    "a serradura",
+    "serradura",
+    "o chão"
+   ],
+   "here": "Parece haver uma espécie de mensagem rabiscada na serradura do chão.",
+   "description": "Palavras escritas na serradura."
+  }
+ },
+ "exits": {
+  "foyer.cloakroom": {
+   "names": [
+    "oeste",
+    "para oeste"
+   ],
+   "here": "Uma porta leva a oeste, ao bengaleiro."
+  },
+  "foyer.bar": {
+   "names": [
+    "sul",
+    "para sul"
+   ],
+   "here": "Uma porta leva a sul, ao bar."
+  },
+  "foyer.street": {
+   "names": [
+    "norte",
+    "para norte",
+    "para fora",
+    "a entrada"
+   ],
+   "here": "A entrada da rua fica a norte."
+  },
+  "cloakroom.foyer": {
+   "names": [
+    "este",
+    "para este",
+    "voltar"
+   ],
+   "here": "O caminho de volta ao átrio fica a este."
+  },
+  "bar.foyer": {
+   "names": [
+    "norte",
+    "para norte",
+    "voltar"
+   ],
+   "here": "O átrio fica de volta a norte."
+  }
+ },
+ "flags": {},
+ "say": {
+  "street_shut": "Acabaste de chegar e, além disso, o tempo lá fora parece piorar.",
+  "bar_dark": "Está escuro como breu lá dentro. Só ias tropeçar no escuro – e podias estragar alguma coisa.",
+  "cloak_hung": "Penduras a capa de veludo no cabide. De imediato, o teatro inteiro parece um pouco mais claro.",
+  "cloak_where": "Este não é lugar para deixar uma capa tão fina largada.",
+  "message_read": "A mensagem, escrita com cuidado na serradura, diz…",
+  "hint_dark": "A escuridão parece agarrar-se à tua capa.",
+  "hint_hang": "Há algum lugar para deixar uma capa?",
+  "hint_hook": "No bengaleiro, diz: pendura a capa no cabide.",
+  "hint_bar": "Agora vai ao bar e lê a mensagem na serradura."
+ }
+}

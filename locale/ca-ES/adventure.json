@@ -1,0 +1,154 @@
+{
+ "title": "La capa de foscor",
+ "names": [
+  "capa de foscor",
+  "la capa de foscor",
+  "el teatre de l'òpera"
+ ],
+ "about": "Una aventura petitona en un teatre de l'òpera: el primer exemple clàssic de ficció interactiva, segons Cloak of Darkness de Roger Firth.",
+ "intro": [
+  "Corres per la nit plujosa de novembre i t'alegres de veure els llums brillants del teatre de l'òpera.",
+  "Quina cosa més estranya que no hi hagi ningú més, però no has vingut fins aquí per admirar el temps."
+ ],
+ "win": [
+  "Has guanyat!",
+  "El teatre està en silenci, el serradís és llis i, en algun lloc, una capa de vellut espera pacient al seu penjador."
+ ],
+ "rooms": {
+  "foyer": {
+   "name": "el vestíbul",
+   "names": [
+    "vestíbul",
+    "el vestíbul",
+    "el vestíbul de l'òpera",
+    "el saló"
+   ],
+   "description": "Un saló ampli, esplèndidament decorat de vermell i or, amb llums d'aranya brillants sobre teu."
+  },
+  "cloakroom": {
+   "name": "el guarda-roba",
+   "names": [
+    "guarda-roba",
+    "el guarda-roba"
+   ],
+   "description": "Les parets d'aquesta cambreta eren plenes de penjadors, però ara només en queda un."
+  },
+  "bar": {
+   "name": "el bar",
+   "names": [
+    "bar",
+    "el bar"
+   ],
+   "description": "El bar, molt més rústec del que diries després de l'esplendor del vestíbul."
+  },
+  "street": {
+   "name": "el carrer",
+   "names": [
+    "carrer"
+   ],
+   "description": "El carrer plujós."
+  },
+  "end": {
+   "name": "el final",
+   "names": [
+    "final"
+   ],
+   "description": "Fi."
+  }
+ },
+ "items": {
+  "cloak": {
+   "name": "la capa",
+   "names": [
+    "capa",
+    "la capa",
+    "la capa de vellut",
+    "la meva capa"
+   ],
+   "description": "Una bonica capa de vellut ribetejada de setí, una mica esquitxada de pluja. És tan negra que sembla que xucli la llum de l'habitació."
+  },
+  "hook": {
+   "name": "el penjador",
+   "names": [
+    "penjador",
+    "el penjador",
+    "el ganxo"
+   ],
+   "here": "Hi ha un petit penjador de llautó cargolat a la paret.",
+   "description": "Només un petit penjador de llautó cargolat a la paret."
+  },
+  "hung": {
+   "name": "la capa al penjador",
+   "names": [
+    "la capa al penjador"
+   ],
+   "here": "La teva capa de vellut penja del penjador.",
+   "description": "La teva capa de vellut penja del penjador i xucla la llum en silenci."
+  },
+  "message": {
+   "name": "el missatge",
+   "names": [
+    "missatge",
+    "el missatge",
+    "el serradís",
+    "serradís",
+    "el terra"
+   ],
+   "here": "Sembla que hi ha una mena de missatge gargotejat al serradís del terra.",
+   "description": "Paraules escrites al serradís."
+  }
+ },
+ "exits": {
+  "foyer.cloakroom": {
+   "names": [
+    "oest",
+    "cap a l'oest"
+   ],
+   "here": "Una porta porta cap a l'oest, al guarda-roba."
+  },
+  "foyer.bar": {
+   "names": [
+    "sud",
+    "cap al sud"
+   ],
+   "here": "Una porta porta cap al sud, al bar."
+  },
+  "foyer.street": {
+   "names": [
+    "nord",
+    "cap al nord",
+    "fora",
+    "l'entrada"
+   ],
+   "here": "L'entrada des del carrer és al nord."
+  },
+  "cloakroom.foyer": {
+   "names": [
+    "est",
+    "cap a l'est",
+    "enrere"
+   ],
+   "here": "El camí de tornada al vestíbul és a l'est."
+  },
+  "bar.foyer": {
+   "names": [
+    "nord",
+    "cap al nord",
+    "enrere"
+   ],
+   "here": "El vestíbul queda al nord."
+  }
+ },
+ "flags": {},
+ "say": {
+  "street_shut": "Acabes d'arribar i, a més, sembla que el temps fora empitjora.",
+  "bar_dark": "Allà dins és fosc com la gola d'un llop. Només ensopegaries a les fosques i podries espatllar alguna cosa.",
+  "cloak_hung": "Penges la capa de vellut al penjador. De seguida tot el teatre sembla una mica més lluminós.",
+  "cloak_where": "Aquest no és lloc per deixar una capa tan fina per terra.",
+  "message_read": "El missatge, escrit amb cura al serradís, diu…",
+  "hint_dark": "La foscor sembla enganxar-se a la teva capa.",
+  "hint_hang": "Hi ha algun lloc on deixar una capa?",
+  "hint_hook": "Al guarda-roba, digues: penja la capa al penjador.",
+  "hint_bar": "Ara ves al bar i llegeix el missatge al serradís."
+ }
+}

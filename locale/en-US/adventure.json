@@ -1,0 +1,150 @@
+{
+ "title": "Cloak of Darkness",
+ "names": [
+  "cloak of darkness",
+  "the cloak of darkness",
+  "the opera house"
+ ],
+ "about": "A tiny adventure in an opera house – the classic first example of interactive fiction, after Roger Firth's Cloak of Darkness.",
+ "intro": [
+  "Hurrying through the rainy November night, you are glad to see the bright lights of the opera house.",
+  "Odd that nobody else is about – but you haven't come all this way to admire the weather."
+ ],
+ "win": [
+  "You have won!",
+  "The opera house is quiet, the sawdust lies smooth – and somewhere a velvet cloak hangs patiently on its hook."
+ ],
+ "rooms": {
+  "foyer": {
+   "name": "the foyer",
+   "names": [
+    "foyer",
+    "the foyer of the opera house",
+    "the hall"
+   ],
+   "description": "A spacious hall, splendidly decorated in red and gold, with glittering chandeliers overhead."
+  },
+  "cloakroom": {
+   "name": "the cloakroom",
+   "names": [
+    "cloakroom"
+   ],
+   "description": "The walls of this small room were clearly once lined with hooks, though now only one remains."
+  },
+  "bar": {
+   "name": "the bar",
+   "names": [
+    "bar"
+   ],
+   "description": "The bar, much rougher than you'd have guessed after the splendour of the foyer."
+  },
+  "street": {
+   "name": "the street",
+   "names": [
+    "street"
+   ],
+   "description": "The rainy street."
+  },
+  "end": {
+   "name": "the end",
+   "names": [
+    "end"
+   ],
+   "description": "The end."
+  }
+ },
+ "items": {
+  "cloak": {
+   "name": "the cloak",
+   "names": [
+    "cloak",
+    "velvet cloak",
+    "the velvet cloak",
+    "my cloak"
+   ],
+   "description": "A handsome cloak of velvet trimmed with satin, slightly spattered with raindrops. Its blackness is so deep that it almost seems to suck the light from the room."
+  },
+  "hook": {
+   "name": "the hook",
+   "names": [
+    "hook",
+    "the brass hook",
+    "peg"
+   ],
+   "here": "A small brass hook is screwed to the wall.",
+   "description": "Just a small brass hook, screwed to the wall."
+  },
+  "hung": {
+   "name": "the cloak on the hook",
+   "names": [
+    "the cloak on the hook"
+   ],
+   "here": "Your velvet cloak hangs on the hook.",
+   "description": "Your velvet cloak hangs on the hook, quietly soaking up the light."
+  },
+  "message": {
+   "name": "the message",
+   "names": [
+    "message",
+    "the sawdust",
+    "sawdust",
+    "the floor"
+   ],
+   "here": "There seems to be some sort of message scrawled in the sawdust on the floor.",
+   "description": "Words, written in the sawdust."
+  }
+ },
+ "exits": {
+  "foyer.cloakroom": {
+   "names": [
+    "west",
+    "the doorway west"
+   ],
+   "here": "A doorway leads west to the cloakroom."
+  },
+  "foyer.bar": {
+   "names": [
+    "south",
+    "the doorway south"
+   ],
+   "here": "A doorway leads south to the bar."
+  },
+  "foyer.street": {
+   "names": [
+    "north",
+    "outside",
+    "out",
+    "the entrance"
+   ],
+   "here": "The entrance from the street is to the north."
+  },
+  "cloakroom.foyer": {
+   "names": [
+    "east",
+    "back",
+    "out"
+   ],
+   "here": "The way back to the foyer is east."
+  },
+  "bar.foyer": {
+   "names": [
+    "north",
+    "back",
+    "out"
+   ],
+   "here": "The foyer is back to the north."
+  }
+ },
+ "flags": {},
+ "say": {
+  "street_shut": "You've only just arrived, and besides, the weather outside seems to be getting worse.",
+  "bar_dark": "It's pitch black in there. You'd only stumble about in the dark – and you might disturb something.",
+  "cloak_hung": "You hang the velvet cloak on the hook. At once the whole opera house seems a little brighter.",
+  "cloak_where": "This is no place to leave a fine cloak lying about.",
+  "message_read": "The message, neatly marked in the sawdust, reads …",
+  "hint_dark": "The darkness seems to cling to your cloak.",
+  "hint_hang": "Is there somewhere to leave a cloak?",
+  "hint_hook": "In the cloakroom, say: hang the cloak on the hook.",
+  "hint_bar": "Now go to the bar and read the message in the sawdust."
+ }
+}

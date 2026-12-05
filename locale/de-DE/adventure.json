@@ -1,0 +1,157 @@
+{
+ "title": "Der Mantel der Dunkelheit",
+ "names": [
+  "mantel der dunkelheit",
+  "der mantel der dunkelheit",
+  "das opernhaus"
+ ],
+ "about": "Ein winziges Abenteuer in einem Opernhaus – das klassische erste Beispiel für interaktive Fiktion, nach Roger Firths Cloak of Darkness.",
+ "intro": [
+  "Du eilst durch die verregnete Novembernacht und freust dich über die hellen Lichter des Opernhauses.",
+  "Seltsam, dass sonst niemand da ist – aber du bist nicht den ganzen Weg gekommen, um das Wetter zu bewundern."
+ ],
+ "win": [
+  "Du hast gewonnen!",
+  "Das Opernhaus ist still, das Sägemehl liegt glatt – und irgendwo hängt ein Samtmantel geduldig an seinem Haken."
+ ],
+ "rooms": {
+  "foyer": {
+   "name": "das Foyer",
+   "names": [
+    "foyer",
+    "das foyer",
+    "das foyer des opernhauses",
+    "die halle"
+   ],
+   "description": "Eine weitläufige Halle, prächtig in Rot und Gold geschmückt, mit glitzernden Kronleuchtern über dir."
+  },
+  "cloakroom": {
+   "name": "die Garderobe",
+   "names": [
+    "garderobe",
+    "die garderobe"
+   ],
+   "description": "An den Wänden dieses kleinen Raums hingen einmal viele Haken, jetzt ist nur noch einer übrig."
+  },
+  "bar": {
+   "name": "die Bar",
+   "names": [
+    "bar",
+    "die bar"
+   ],
+   "description": "Die Bar, viel rauer, als man nach der Pracht des Foyers denken würde."
+  },
+  "street": {
+   "name": "die Straße",
+   "names": [
+    "straße"
+   ],
+   "description": "Die verregnete Straße."
+  },
+  "end": {
+   "name": "das Ende",
+   "names": [
+    "ende"
+   ],
+   "description": "Ende."
+  }
+ },
+ "items": {
+  "cloak": {
+   "name": "der Mantel",
+   "names": [
+    "mantel",
+    "den mantel",
+    "samtmantel",
+    "meinen mantel"
+   ],
+   "description": "Ein schöner Samtmantel mit Satinbesatz, ein wenig von Regentropfen gesprenkelt. Er ist so tiefschwarz, dass er das Licht fast aus dem Raum zu saugen scheint."
+  },
+  "hook": {
+   "name": "der Haken",
+   "names": [
+    "haken",
+    "den haken",
+    "messinghaken"
+   ],
+   "here": "Ein kleiner Messinghaken ist an die Wand geschraubt.",
+   "description": "Nur ein kleiner Messinghaken, an die Wand geschraubt."
+  },
+  "hung": {
+   "name": "der Mantel am Haken",
+   "names": [
+    "der mantel am haken"
+   ],
+   "here": "Dein Samtmantel hängt am Haken.",
+   "description": "Dein Samtmantel hängt am Haken und saugt still das Licht auf."
+  },
+  "message": {
+   "name": "die Nachricht",
+   "names": [
+    "nachricht",
+    "die nachricht",
+    "das sägemehl",
+    "sägemehl",
+    "den boden"
+   ],
+   "here": "Im Sägemehl auf dem Boden scheint eine Art Nachricht zu stehen.",
+   "description": "Worte, ins Sägemehl geschrieben."
+  }
+ },
+ "exits": {
+  "foyer.cloakroom": {
+   "names": [
+    "westen",
+    "nach westen"
+   ],
+   "here": "Ein Durchgang führt nach Westen zur Garderobe."
+  },
+  "foyer.bar": {
+   "names": [
+    "süden",
+    "nach süden"
+   ],
+   "here": "Ein Durchgang führt nach Süden zur Bar."
+  },
+  "foyer.street": {
+   "names": [
+    "norden",
+    "nach norden",
+    "raus",
+    "nach draußen",
+    "der eingang"
+   ],
+   "here": "Der Eingang von der Straße liegt im Norden."
+  },
+  "cloakroom.foyer": {
+   "names": [
+    "osten",
+    "nach osten",
+    "zurück",
+    "raus"
+   ],
+   "here": "Der Weg zurück ins Foyer ist im Osten."
+  },
+  "bar.foyer": {
+   "names": [
+    "norden",
+    "nach norden",
+    "zurück",
+    "raus"
+   ],
+   "here": "Das Foyer liegt zurück im Norden."
+  }
+ },
+ "flags": {},
+ "say": {
+  "street_shut": "Du bist gerade erst angekommen, und außerdem scheint das Wetter draußen schlimmer zu werden.",
+  "bar_dark": "Da drin ist es stockdunkel. Du würdest nur im Dunkeln herumstolpern – und vielleicht etwas durcheinanderbringen.",
+  "cloak_hung": "Du hängst den Samtmantel an den Haken. Sofort wirkt das ganze Opernhaus ein bisschen heller.",
+  "cloak_where": "Hier ist kein Ort, einen feinen Mantel herumliegen zu lassen.",
+  "message_read": "Die Nachricht, sauber ins Sägemehl geschrieben, lautet …",
+  "hint_dark": "Die Dunkelheit scheint an deinem Mantel zu kleben.",
+  "hint_hang": "Gibt es einen Ort, an dem man einen Mantel lassen kann?",
+  "hint_hook": "Sag in der Garderobe: häng den Mantel an den Haken.",
+  "hint_bar": "Geh jetzt in die Bar und lies die Nachricht im Sägemehl."
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "title": "Iluntasunaren kapa",
+ "names": [
+  "iluntasunaren kapa",
+  "kapa",
+  "opera antzokia"
+ ],
+ "about": "Opera antzoki bateko abentura txiki-txiki bat: fikzio interaktiboaren lehen adibide klasikoa, Roger Firthen Cloak of Darkness-en arabera.",
+ "intro": [
+  "Azaroko gau euritsuan zehar presaka zoaz, eta pozten zara opera antzokiaren argi distiratsuak ikusteaz.",
+  "Arraroa da beste inor ez egotea – baina ez zara hona etorri eguraldia miresteko."
+ ],
+ "win": [
+  "Irabazi duzu!",
+  "Antzokia isilik dago, zerrautsa leun dago – eta nonbait belusezko kapa bat pazientziaz zain dago bere esekigailuan."
+ ],
+ "rooms": {
+  "foyer": {
+   "name": "atondoa",
+   "names": [
+    "atondoa",
+    "atondora",
+    "operako atondoa",
+    "aretoa"
+   ],
+   "description": "Areto zabal bat, gorriz eta urrez ederki apaindua, lanpara distiratsuak zure gainean dituela."
+  },
+  "cloakroom": {
+   "name": "jantzitegia",
+   "names": [
+    "jantzitegia",
+    "jantzitegira"
+   ],
+   "description": "Gela txiki honetako hormak esekigailuz beteta zeuden garai batean, baina orain bakarra geratzen da."
+  },
+  "bar": {
+   "name": "taberna",
+   "names": [
+    "taberna",
+    "tabernara"
+   ],
+   "description": "Taberna, atondoaren distiraren ondoren espero zitekeena baino askoz zakarragoa."
+  },
+  "street": {
+   "name": "kalea",
+   "names": [
+    "kalea"
+   ],
+   "description": "Kale euritsua."
+  },
+  "end": {
+   "name": "amaiera",
+   "names": [
+    "amaiera"
+   ],
+   "description": "Amaiera."
+  }
+ },
+ "items": {
+  "cloak": {
+   "name": "kapa",
+   "names": [
+    "kapa",
+    "belusezko kapa",
+    "nire kapa"
+   ],
+   "description": "Belusezko kapa eder bat, satinezko ertzarekin, euri tantaz pixka bat zipriztindua. Hain da beltza, ezen gelako argia xurgatzen duela dirudien."
+  },
+  "hook": {
+   "name": "esekigailua",
+   "names": [
+    "esekigailua",
+    "esekigailuan",
+    "kakoa"
+   ],
+   "here": "Letoizko esekigailu txiki bat dago hormari torlojuz lotuta.",
+   "description": "Letoizko esekigailu txiki bat besterik ez, hormari torlojuz lotua."
+  },
+  "hung": {
+   "name": "kapa esekigailuan",
+   "names": [
+    "kapa esekigailuan"
+   ],
+   "here": "Zure belusezko kapa esekigailuan dago zintzilik.",
+   "description": "Zure belusezko kapa esekigailuan dago zintzilik, argia isilean xurgatzen."
+  },
+  "message": {
+   "name": "mezua",
+   "names": [
+    "mezua",
+    "zerrautsa",
+    "lurra"
+   ],
+   "here": "Badirudi lurreko zerrautsean mezu moduko bat idatzita dagoela.",
+   "description": "Zerrautsean idatzitako hitzak."
+  }
+ },
+ "exits": {
+  "foyer.cloakroom": {
+   "names": [
+    "mendebaldera",
+    "mendebaldea"
+   ],
+   "here": "Ate batek mendebaldera darama, jantzitegira."
+  },
+  "foyer.bar": {
+   "names": [
+    "hegoaldera",
+    "hegoaldea"
+   ],
+   "here": "Ate batek hegoaldera darama, tabernara."
+  },
+  "foyer.street": {
+   "names": [
+    "iparraldera",
+    "iparraldea",
+    "kanpora",
+    "sarrera"
+   ],
+   "here": "Kaleko sarrera iparraldean dago."
+  },
+  "cloakroom.foyer": {
+   "names": [
+    "ekialdera",
+    "ekialdea",
+    "atzera"
+   ],
+   "here": "Atondora itzultzeko bidea ekialdean dago."
+  },
+  "bar.foyer": {
+   "names": [
+    "iparraldera",
+    "iparraldea",
+    "atzera"
+   ],
+   "here": "Atondoa iparraldean dago berriro."
+  }
+ },
+ "flags": {},
+ "say": {
+  "street_shut": "Iritsi berria zara, eta gainera kanpoko eguraldia okertzen ari dela dirudi.",
+  "bar_dark": "Ilun beltza dago han barruan. Iluntasunean estropezu egingo zenuke – eta zerbait hondatu.",
+  "cloak_hung": "Belusezko kapa esekigailuan zintzilikatzen duzu. Berehala antzoki osoa argiago dagoela dirudi.",
+  "cloak_where": "Hau ez da kapa dotore bat utzita uzteko lekua.",
+  "message_read": "Mezuak, zerrautsean txukun idatzita, hau dio…",
+  "hint_dark": "Badirudi iluntasuna zure kapari itsatsita dagoela.",
+  "hint_hang": "Ba al dago kapa bat uzteko lekurik?",
+  "hint_hook": "Jantzitegian, esan: zintzilikatu kapa esekigailuan.",
+  "hint_bar": "Orain joan tabernara eta irakurri zerrautseko mezua."
+ }
+}
