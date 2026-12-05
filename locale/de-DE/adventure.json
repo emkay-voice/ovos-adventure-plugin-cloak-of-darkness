@@ -14,144 +14,107 @@
   "Du hast gewonnen!",
   "Das Opernhaus ist still, das Sägemehl liegt glatt – und irgendwo hängt ein Samtmantel geduldig an seinem Haken."
  ],
- "rooms": {
-  "foyer": {
-   "name": "das Foyer",
-   "names": [
-    "foyer",
-    "das foyer",
-    "das foyer des opernhauses",
-    "die halle"
-   ],
-   "description": "Eine weitläufige Halle, prächtig in Rot und Gold geschmückt, mit glitzernden Kronleuchtern über dir."
-  },
-  "cloakroom": {
-   "name": "die Garderobe",
-   "names": [
-    "garderobe",
-    "die garderobe"
-   ],
-   "description": "An den Wänden dieses kleinen Raums hingen einmal viele Haken, jetzt ist nur noch einer übrig."
-  },
-  "bar": {
-   "name": "die Bar",
-   "names": [
-    "bar",
-    "die bar"
-   ],
-   "description": "Die Bar, viel rauer, als man nach der Pracht des Foyers denken würde."
-  },
-  "street": {
-   "name": "die Straße",
-   "names": [
-    "straße"
-   ],
-   "description": "Die verregnete Straße."
-  },
-  "end": {
-   "name": "das Ende",
-   "names": [
-    "ende"
-   ],
-   "description": "Ende."
-  }
- },
- "items": {
-  "cloak": {
-   "name": "der Mantel",
-   "names": [
-    "mantel",
-    "den mantel",
-    "samtmantel",
-    "meinen mantel"
-   ],
-   "description": "Ein schöner Samtmantel mit Satinbesatz, ein wenig von Regentropfen gesprenkelt. Er ist so tiefschwarz, dass er das Licht fast aus dem Raum zu saugen scheint."
-  },
-  "hook": {
-   "name": "der Haken",
-   "names": [
-    "haken",
-    "den haken",
-    "messinghaken"
-   ],
-   "here": "Ein kleiner Messinghaken ist an die Wand geschraubt.",
-   "description": "Nur ein kleiner Messinghaken, an die Wand geschraubt."
-  },
-  "hung": {
-   "name": "der Mantel am Haken",
-   "names": [
-    "der mantel am haken"
-   ],
-   "here": "Dein Samtmantel hängt am Haken.",
-   "description": "Dein Samtmantel hängt am Haken und saugt still das Licht auf."
-  },
-  "message": {
-   "name": "die Nachricht",
-   "names": [
-    "nachricht",
-    "die nachricht",
-    "das sägemehl",
-    "sägemehl",
-    "den boden"
-   ],
-   "here": "Im Sägemehl auf dem Boden scheint eine Art Nachricht zu stehen.",
-   "description": "Worte, ins Sägemehl geschrieben."
-  }
- },
- "exits": {
-  "foyer.cloakroom": {
-   "names": [
-    "westen",
-    "nach westen"
-   ],
-   "here": "Ein Durchgang führt nach Westen zur Garderobe."
-  },
-  "foyer.bar": {
-   "names": [
-    "süden",
-    "nach süden"
-   ],
-   "here": "Ein Durchgang führt nach Süden zur Bar."
-  },
-  "foyer.street": {
-   "names": [
-    "norden",
-    "nach norden",
-    "raus",
-    "nach draußen",
-    "der eingang"
-   ],
-   "here": "Der Eingang von der Straße liegt im Norden."
-  },
-  "cloakroom.foyer": {
-   "names": [
-    "osten",
-    "nach osten",
-    "zurück",
-    "raus"
-   ],
-   "here": "Der Weg zurück ins Foyer ist im Osten."
-  },
-  "bar.foyer": {
-   "names": [
-    "norden",
-    "nach norden",
-    "zurück",
-    "raus"
-   ],
-   "here": "Das Foyer liegt zurück im Norden."
-  }
- },
- "flags": {},
- "say": {
-  "street_shut": "Du bist gerade erst angekommen, und außerdem scheint das Wetter draußen schlimmer zu werden.",
-  "bar_dark": "Da drin ist es stockdunkel. Du würdest nur im Dunkeln herumstolpern – und vielleicht etwas durcheinanderbringen.",
-  "cloak_hung": "Du hängst den Samtmantel an den Haken. Sofort wirkt das ganze Opernhaus ein bisschen heller.",
-  "cloak_where": "Hier ist kein Ort, einen feinen Mantel herumliegen zu lassen.",
-  "message_read": "Die Nachricht, sauber ins Sägemehl geschrieben, lautet …",
-  "hint_dark": "Die Dunkelheit scheint an deinem Mantel zu kleben.",
-  "hint_hang": "Gibt es einen Ort, an dem man einen Mantel lassen kann?",
-  "hint_hook": "Sag in der Garderobe: häng den Mantel an den Haken.",
-  "hint_bar": "Geh jetzt in die Bar und lies die Nachricht im Sägemehl."
- }
+ "room.foyer.name": "das Foyer",
+ "room.foyer.names": [
+  "foyer",
+  "das foyer",
+  "das foyer des opernhauses",
+  "die halle"
+ ],
+ "room.foyer.description": "Eine weitläufige Halle, prächtig in Rot und Gold geschmückt, mit glitzernden Kronleuchtern über dir.",
+ "room.cloakroom.name": "die Garderobe",
+ "room.cloakroom.names": [
+  "garderobe",
+  "die garderobe"
+ ],
+ "room.cloakroom.description": "An den Wänden dieses kleinen Raums hingen einmal viele Haken, jetzt ist nur noch einer übrig.",
+ "room.bar.name": "die Bar",
+ "room.bar.names": [
+  "bar",
+  "die bar"
+ ],
+ "room.bar.description": "Die Bar, viel rauer, als man nach der Pracht des Foyers denken würde.",
+ "room.street.name": "die Straße",
+ "room.street.names": [
+  "straße"
+ ],
+ "room.street.description": "Die verregnete Straße.",
+ "room.end.name": "das Ende",
+ "room.end.names": [
+  "ende"
+ ],
+ "room.end.description": "Ende.",
+ "item.cloak.name": "der Mantel",
+ "item.cloak.names": [
+  "mantel",
+  "den mantel",
+  "samtmantel",
+  "meinen mantel"
+ ],
+ "item.cloak.description": "Ein schöner Samtmantel mit Satinbesatz, ein wenig von Regentropfen gesprenkelt. Er ist so tiefschwarz, dass er das Licht fast aus dem Raum zu saugen scheint.",
+ "item.hook.name": "der Haken",
+ "item.hook.names": [
+  "haken",
+  "den haken",
+  "messinghaken"
+ ],
+ "item.hook.here": "Ein kleiner Messinghaken ist an die Wand geschraubt.",
+ "item.hook.description": "Nur ein kleiner Messinghaken, an die Wand geschraubt.",
+ "item.hung.name": "der Mantel am Haken",
+ "item.hung.names": [
+  "der mantel am haken"
+ ],
+ "item.hung.here": "Dein Samtmantel hängt am Haken.",
+ "item.hung.description": "Dein Samtmantel hängt am Haken und saugt still das Licht auf.",
+ "item.message.name": "die Nachricht",
+ "item.message.names": [
+  "nachricht",
+  "die nachricht",
+  "das sägemehl",
+  "sägemehl",
+  "den boden"
+ ],
+ "item.message.here": "Im Sägemehl auf dem Boden scheint eine Art Nachricht zu stehen.",
+ "item.message.description": "Worte, ins Sägemehl geschrieben.",
+ "exit.foyer.cloakroom.names": [
+  "westen",
+  "nach westen"
+ ],
+ "exit.foyer.cloakroom.here": "Ein Durchgang führt nach Westen zur Garderobe.",
+ "exit.foyer.bar.names": [
+  "süden",
+  "nach süden"
+ ],
+ "exit.foyer.bar.here": "Ein Durchgang führt nach Süden zur Bar.",
+ "exit.foyer.street.names": [
+  "norden",
+  "nach norden",
+  "raus",
+  "nach draußen",
+  "der eingang"
+ ],
+ "exit.foyer.street.here": "Der Eingang von der Straße liegt im Norden.",
+ "exit.cloakroom.foyer.names": [
+  "osten",
+  "nach osten",
+  "zurück",
+  "raus"
+ ],
+ "exit.cloakroom.foyer.here": "Der Weg zurück ins Foyer ist im Osten.",
+ "exit.bar.foyer.names": [
+  "norden",
+  "nach norden",
+  "zurück",
+  "raus"
+ ],
+ "exit.bar.foyer.here": "Das Foyer liegt zurück im Norden.",
+ "say.street_shut": "Du bist gerade erst angekommen, und außerdem scheint das Wetter draußen schlimmer zu werden.",
+ "say.bar_dark": "Da drin ist es stockdunkel. Du würdest nur im Dunkeln herumstolpern – und vielleicht etwas durcheinanderbringen.",
+ "say.cloak_hung": "Du hängst den Samtmantel an den Haken. Sofort wirkt das ganze Opernhaus ein bisschen heller.",
+ "say.cloak_where": "Hier ist kein Ort, einen feinen Mantel herumliegen zu lassen.",
+ "say.message_read": "Die Nachricht, sauber ins Sägemehl geschrieben, lautet …",
+ "say.hint_dark": "Die Dunkelheit scheint an deinem Mantel zu kleben.",
+ "say.hint_hang": "Gibt es einen Ort, an dem man einen Mantel lassen kann?",
+ "say.hint_hook": "Sag in der Garderobe: häng den Mantel an den Haken.",
+ "say.hint_bar": "Geh jetzt in die Bar und lies die Nachricht im Sägemehl."
 }

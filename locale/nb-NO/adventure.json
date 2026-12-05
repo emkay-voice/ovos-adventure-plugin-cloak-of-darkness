@@ -14,138 +14,101 @@
   "Du har vunnet!",
   "Operahuset er stille, sagflisen ligger glatt – og et sted henger en fløyelskappe tålmodig på knaggen sin."
  ],
- "rooms": {
-  "foyer": {
-   "name": "foajeen",
-   "names": [
-    "foaje",
-    "foajeen",
-    "operahusets foaje",
-    "hallen"
-   ],
-   "description": "En romslig hall, praktfullt dekorert i rødt og gull, med glitrende lysekroner over deg."
-  },
-  "cloakroom": {
-   "name": "garderoben",
-   "names": [
-    "garderoben",
-    "garderobe"
-   ],
-   "description": "Veggene i det lille rommet var en gang fulle av knagger, men nå er det bare én igjen."
-  },
-  "bar": {
-   "name": "baren",
-   "names": [
-    "baren",
-    "bar"
-   ],
-   "description": "Baren, mye røffere enn man skulle tro etter foajeens prakt."
-  },
-  "street": {
-   "name": "gaten",
-   "names": [
-    "gaten"
-   ],
-   "description": "Den regnvåte gaten."
-  },
-  "end": {
-   "name": "slutten",
-   "names": [
-    "slutten"
-   ],
-   "description": "Slutt."
-  }
- },
- "items": {
-  "cloak": {
-   "name": "kappen",
-   "names": [
-    "kappen",
-    "fløyelskappen",
-    "kappen min"
-   ],
-   "description": "En flott kappe av fløyel med satengkant, litt stenket av regndråper. Den er så dypt svart at den nesten suger lyset ut av rommet."
-  },
-  "hook": {
-   "name": "knaggen",
-   "names": [
-    "knaggen",
-    "messingknaggen",
-    "kroken"
-   ],
-   "here": "En liten messingknagg er skrudd fast i veggen.",
-   "description": "Bare en liten messingknagg, skrudd fast i veggen."
-  },
-  "hung": {
-   "name": "kappen på knaggen",
-   "names": [
-    "kappen på knaggen"
-   ],
-   "here": "Fløyelskappen din henger på knaggen.",
-   "description": "Fløyelskappen din henger på knaggen og suger stille til seg lyset."
-  },
-  "message": {
-   "name": "beskjeden",
-   "names": [
-    "beskjeden",
-    "sagflisen",
-    "gulvet"
-   ],
-   "here": "Det ser ut til å være en slags beskjed skrevet i sagflisen på gulvet.",
-   "description": "Ord, skrevet i sagflisen."
-  }
- },
- "exits": {
-  "foyer.cloakroom": {
-   "names": [
-    "vest",
-    "døråpningen mot vest"
-   ],
-   "here": "En døråpning fører vestover til garderoben."
-  },
-  "foyer.bar": {
-   "names": [
-    "sør",
-    "døråpningen mot sør"
-   ],
-   "here": "En døråpning fører sørover til baren."
-  },
-  "foyer.street": {
-   "names": [
-    "nord",
-    "utenfor",
-    "ut",
-    "inngangen"
-   ],
-   "here": "Inngangen fra gaten er mot nord."
-  },
-  "cloakroom.foyer": {
-   "names": [
-    "øst",
-    "tilbake",
-    "ut"
-   ],
-   "here": "Veien tilbake til foajeen er østover."
-  },
-  "bar.foyer": {
-   "names": [
-    "nord",
-    "tilbake",
-    "ut"
-   ],
-   "here": "Foajeen ligger tilbake mot nord."
-  }
- },
- "flags": {},
- "say": {
-  "street_shut": "Du har jo nettopp kommet, og dessuten ser været ut til å bli verre.",
-  "bar_dark": "Det er bekmørkt der inne. Du ville bare snuble rundt i mørket – og kanskje forstyrre noe.",
-  "cloak_hung": "Du henger fløyelskappen på knaggen. Med en gang virker hele operahuset litt lysere.",
-  "cloak_where": "Dette er ikke stedet å la en fin kappe ligge og slenge.",
-  "message_read": "Beskjeden, pent skrevet i sagflisen, lyder …",
-  "hint_dark": "Mørket ser ut til å klistre seg til kappen din.",
-  "hint_hang": "Finnes det et sted å legge fra seg en kappe?",
-  "hint_hook": "I garderoben, si: heng kappen på knaggen.",
-  "hint_bar": "Gå nå inn i baren og les beskjeden i sagflisen."
- }
+ "room.foyer.name": "foajeen",
+ "room.foyer.names": [
+  "foaje",
+  "foajeen",
+  "operahusets foaje",
+  "hallen"
+ ],
+ "room.foyer.description": "En romslig hall, praktfullt dekorert i rødt og gull, med glitrende lysekroner over deg.",
+ "room.cloakroom.name": "garderoben",
+ "room.cloakroom.names": [
+  "garderoben",
+  "garderobe"
+ ],
+ "room.cloakroom.description": "Veggene i det lille rommet var en gang fulle av knagger, men nå er det bare én igjen.",
+ "room.bar.name": "baren",
+ "room.bar.names": [
+  "baren",
+  "bar"
+ ],
+ "room.bar.description": "Baren, mye røffere enn man skulle tro etter foajeens prakt.",
+ "room.street.name": "gaten",
+ "room.street.names": [
+  "gaten"
+ ],
+ "room.street.description": "Den regnvåte gaten.",
+ "room.end.name": "slutten",
+ "room.end.names": [
+  "slutten"
+ ],
+ "room.end.description": "Slutt.",
+ "item.cloak.name": "kappen",
+ "item.cloak.names": [
+  "kappen",
+  "fløyelskappen",
+  "kappen min"
+ ],
+ "item.cloak.description": "En flott kappe av fløyel med satengkant, litt stenket av regndråper. Den er så dypt svart at den nesten suger lyset ut av rommet.",
+ "item.hook.name": "knaggen",
+ "item.hook.names": [
+  "knaggen",
+  "messingknaggen",
+  "kroken"
+ ],
+ "item.hook.here": "En liten messingknagg er skrudd fast i veggen.",
+ "item.hook.description": "Bare en liten messingknagg, skrudd fast i veggen.",
+ "item.hung.name": "kappen på knaggen",
+ "item.hung.names": [
+  "kappen på knaggen"
+ ],
+ "item.hung.here": "Fløyelskappen din henger på knaggen.",
+ "item.hung.description": "Fløyelskappen din henger på knaggen og suger stille til seg lyset.",
+ "item.message.name": "beskjeden",
+ "item.message.names": [
+  "beskjeden",
+  "sagflisen",
+  "gulvet"
+ ],
+ "item.message.here": "Det ser ut til å være en slags beskjed skrevet i sagflisen på gulvet.",
+ "item.message.description": "Ord, skrevet i sagflisen.",
+ "exit.foyer.cloakroom.names": [
+  "vest",
+  "døråpningen mot vest"
+ ],
+ "exit.foyer.cloakroom.here": "En døråpning fører vestover til garderoben.",
+ "exit.foyer.bar.names": [
+  "sør",
+  "døråpningen mot sør"
+ ],
+ "exit.foyer.bar.here": "En døråpning fører sørover til baren.",
+ "exit.foyer.street.names": [
+  "nord",
+  "utenfor",
+  "ut",
+  "inngangen"
+ ],
+ "exit.foyer.street.here": "Inngangen fra gaten er mot nord.",
+ "exit.cloakroom.foyer.names": [
+  "øst",
+  "tilbake",
+  "ut"
+ ],
+ "exit.cloakroom.foyer.here": "Veien tilbake til foajeen er østover.",
+ "exit.bar.foyer.names": [
+  "nord",
+  "tilbake",
+  "ut"
+ ],
+ "exit.bar.foyer.here": "Foajeen ligger tilbake mot nord.",
+ "say.street_shut": "Du har jo nettopp kommet, og dessuten ser været ut til å bli verre.",
+ "say.bar_dark": "Det er bekmørkt der inne. Du ville bare snuble rundt i mørket – og kanskje forstyrre noe.",
+ "say.cloak_hung": "Du henger fløyelskappen på knaggen. Med en gang virker hele operahuset litt lysere.",
+ "say.cloak_where": "Dette er ikke stedet å la en fin kappe ligge og slenge.",
+ "say.message_read": "Beskjeden, pent skrevet i sagflisen, lyder …",
+ "say.hint_dark": "Mørket ser ut til å klistre seg til kappen din.",
+ "say.hint_hang": "Finnes det et sted å legge fra seg en kappe?",
+ "say.hint_hook": "I garderoben, si: heng kappen på knaggen.",
+ "say.hint_bar": "Gå nå inn i baren og les beskjeden i sagflisen."
 }

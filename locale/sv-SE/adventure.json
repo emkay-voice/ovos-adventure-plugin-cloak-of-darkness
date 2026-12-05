@@ -14,138 +14,101 @@
   "Du har vunnit!",
   "Operahuset är tyst, sågspånet ligger slätt – och någonstans hänger en sammetskappa tålmodigt på sin krok."
  ],
- "rooms": {
-  "foyer": {
-   "name": "foajén",
-   "names": [
-    "foajé",
-    "foajén",
-    "operahusets foajé",
-    "hallen"
-   ],
-   "description": "En rymlig hall, praktfullt dekorerad i rött och guld, med glittrande kristallkronor ovanför."
-  },
-  "cloakroom": {
-   "name": "garderoben",
-   "names": [
-    "garderoben",
-    "garderob"
-   ],
-   "description": "Väggarna i det lilla rummet var en gång fulla av krokar, men nu finns bara en kvar."
-  },
-  "bar": {
-   "name": "baren",
-   "names": [
-    "baren",
-    "bar"
-   ],
-   "description": "Baren, mycket råare än man kunde tro efter foajéns prakt."
-  },
-  "street": {
-   "name": "gatan",
-   "names": [
-    "gatan"
-   ],
-   "description": "Den regniga gatan."
-  },
-  "end": {
-   "name": "slutet",
-   "names": [
-    "slutet"
-   ],
-   "description": "Slut."
-  }
- },
- "items": {
-  "cloak": {
-   "name": "kappan",
-   "names": [
-    "kappan",
-    "sammetskappan",
-    "min kappa"
-   ],
-   "description": "En stilig kappa av sammet med satinkant, lätt stänkt av regndroppar. Den är så djupt svart att den nästan suger ljuset ur rummet."
-  },
-  "hook": {
-   "name": "kroken",
-   "names": [
-    "kroken",
-    "mässingskroken",
-    "hängaren"
-   ],
-   "here": "En liten mässingskrok sitter fastskruvad i väggen.",
-   "description": "Bara en liten mässingskrok, fastskruvad i väggen."
-  },
-  "hung": {
-   "name": "kappan på kroken",
-   "names": [
-    "kappan på kroken"
-   ],
-   "here": "Din sammetskappa hänger på kroken.",
-   "description": "Din sammetskappa hänger på kroken och suger tyst åt sig ljuset."
-  },
-  "message": {
-   "name": "meddelandet",
-   "names": [
-    "meddelandet",
-    "sågspånet",
-    "golvet"
-   ],
-   "here": "Det verkar finnas något slags meddelande klottrat i sågspånet på golvet.",
-   "description": "Ord, skrivna i sågspånet."
-  }
- },
- "exits": {
-  "foyer.cloakroom": {
-   "names": [
-    "väster",
-    "dörröppningen i väster"
-   ],
-   "here": "En dörröppning leder västerut till garderoben."
-  },
-  "foyer.bar": {
-   "names": [
-    "söder",
-    "dörröppningen i söder"
-   ],
-   "here": "En dörröppning leder söderut till baren."
-  },
-  "foyer.street": {
-   "names": [
-    "norr",
-    "utomhus",
-    "ut",
-    "entrén"
-   ],
-   "here": "Entrén från gatan ligger åt norr."
-  },
-  "cloakroom.foyer": {
-   "names": [
-    "öster",
-    "tillbaka",
-    "ut"
-   ],
-   "here": "Vägen tillbaka till foajén är österut."
-  },
-  "bar.foyer": {
-   "names": [
-    "norr",
-    "tillbaka",
-    "ut"
-   ],
-   "here": "Foajén ligger tillbaka åt norr."
-  }
- },
- "flags": {},
- "say": {
-  "street_shut": "Du har ju precis kommit, och dessutom verkar vädret bli värre.",
-  "bar_dark": "Det är kolsvart där inne. Du skulle bara snubbla omkring i mörkret – och kanske störa något.",
-  "cloak_hung": "Du hänger sammetskappan på kroken. Genast känns hela operahuset lite ljusare.",
-  "cloak_where": "Det här är inget ställe att lämna en fin kappa på.",
-  "message_read": "Meddelandet, prydligt skrivet i sågspånet, lyder …",
-  "hint_dark": "Mörkret verkar klänga sig fast vid din kappa.",
-  "hint_hang": "Finns det någonstans att lämna en kappa?",
-  "hint_hook": "I garderoben, säg: häng kappan på kroken.",
-  "hint_bar": "Gå nu in i baren och läs meddelandet i sågspånet."
- }
+ "room.foyer.name": "foajén",
+ "room.foyer.names": [
+  "foajé",
+  "foajén",
+  "operahusets foajé",
+  "hallen"
+ ],
+ "room.foyer.description": "En rymlig hall, praktfullt dekorerad i rött och guld, med glittrande kristallkronor ovanför.",
+ "room.cloakroom.name": "garderoben",
+ "room.cloakroom.names": [
+  "garderoben",
+  "garderob"
+ ],
+ "room.cloakroom.description": "Väggarna i det lilla rummet var en gång fulla av krokar, men nu finns bara en kvar.",
+ "room.bar.name": "baren",
+ "room.bar.names": [
+  "baren",
+  "bar"
+ ],
+ "room.bar.description": "Baren, mycket råare än man kunde tro efter foajéns prakt.",
+ "room.street.name": "gatan",
+ "room.street.names": [
+  "gatan"
+ ],
+ "room.street.description": "Den regniga gatan.",
+ "room.end.name": "slutet",
+ "room.end.names": [
+  "slutet"
+ ],
+ "room.end.description": "Slut.",
+ "item.cloak.name": "kappan",
+ "item.cloak.names": [
+  "kappan",
+  "sammetskappan",
+  "min kappa"
+ ],
+ "item.cloak.description": "En stilig kappa av sammet med satinkant, lätt stänkt av regndroppar. Den är så djupt svart att den nästan suger ljuset ur rummet.",
+ "item.hook.name": "kroken",
+ "item.hook.names": [
+  "kroken",
+  "mässingskroken",
+  "hängaren"
+ ],
+ "item.hook.here": "En liten mässingskrok sitter fastskruvad i väggen.",
+ "item.hook.description": "Bara en liten mässingskrok, fastskruvad i väggen.",
+ "item.hung.name": "kappan på kroken",
+ "item.hung.names": [
+  "kappan på kroken"
+ ],
+ "item.hung.here": "Din sammetskappa hänger på kroken.",
+ "item.hung.description": "Din sammetskappa hänger på kroken och suger tyst åt sig ljuset.",
+ "item.message.name": "meddelandet",
+ "item.message.names": [
+  "meddelandet",
+  "sågspånet",
+  "golvet"
+ ],
+ "item.message.here": "Det verkar finnas något slags meddelande klottrat i sågspånet på golvet.",
+ "item.message.description": "Ord, skrivna i sågspånet.",
+ "exit.foyer.cloakroom.names": [
+  "väster",
+  "dörröppningen i väster"
+ ],
+ "exit.foyer.cloakroom.here": "En dörröppning leder västerut till garderoben.",
+ "exit.foyer.bar.names": [
+  "söder",
+  "dörröppningen i söder"
+ ],
+ "exit.foyer.bar.here": "En dörröppning leder söderut till baren.",
+ "exit.foyer.street.names": [
+  "norr",
+  "utomhus",
+  "ut",
+  "entrén"
+ ],
+ "exit.foyer.street.here": "Entrén från gatan ligger åt norr.",
+ "exit.cloakroom.foyer.names": [
+  "öster",
+  "tillbaka",
+  "ut"
+ ],
+ "exit.cloakroom.foyer.here": "Vägen tillbaka till foajén är österut.",
+ "exit.bar.foyer.names": [
+  "norr",
+  "tillbaka",
+  "ut"
+ ],
+ "exit.bar.foyer.here": "Foajén ligger tillbaka åt norr.",
+ "say.street_shut": "Du har ju precis kommit, och dessutom verkar vädret bli värre.",
+ "say.bar_dark": "Det är kolsvart där inne. Du skulle bara snubbla omkring i mörkret – och kanske störa något.",
+ "say.cloak_hung": "Du hänger sammetskappan på kroken. Genast känns hela operahuset lite ljusare.",
+ "say.cloak_where": "Det här är inget ställe att lämna en fin kappa på.",
+ "say.message_read": "Meddelandet, prydligt skrivet i sågspånet, lyder …",
+ "say.hint_dark": "Mörkret verkar klänga sig fast vid din kappa.",
+ "say.hint_hang": "Finns det någonstans att lämna en kappa?",
+ "say.hint_hook": "I garderoben, säg: häng kappan på kroken.",
+ "say.hint_bar": "Gå nu in i baren och läs meddelandet i sågspånet."
 }

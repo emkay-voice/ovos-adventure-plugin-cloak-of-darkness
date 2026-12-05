@@ -14,141 +14,104 @@
   "Gañaches!",
   "O teatro está en silencio, o serrín está liso e, nalgún lugar, unha capa de veludo agarda paciente no seu colgadoiro."
  ],
- "rooms": {
-  "foyer": {
-   "name": "o vestíbulo",
-   "names": [
-    "vestíbulo",
-    "o vestíbulo",
-    "o vestíbulo da ópera",
-    "o salón"
-   ],
-   "description": "Un salón amplo, espléndidamente decorado en vermello e ouro, con lámpadas de araña relucentes enriba de ti."
-  },
-  "cloakroom": {
-   "name": "o gardarroupa",
-   "names": [
-    "gardarroupa",
-    "o gardarroupa"
-   ],
-   "description": "As paredes deste cuartiño estiveron cheas de colgadoiros, pero agora só queda un."
-  },
-  "bar": {
-   "name": "o bar",
-   "names": [
-    "bar",
-    "o bar"
-   ],
-   "description": "O bar, moito máis tosco do que agardarías tras o esplendor do vestíbulo."
-  },
-  "street": {
-   "name": "a rúa",
-   "names": [
-    "rúa"
-   ],
-   "description": "A rúa chuviosa."
-  },
-  "end": {
-   "name": "o final",
-   "names": [
-    "final"
-   ],
-   "description": "Fin."
-  }
- },
- "items": {
-  "cloak": {
-   "name": "a capa",
-   "names": [
-    "capa",
-    "a capa",
-    "a capa de veludo",
-    "a miña capa"
-   ],
-   "description": "Unha bonita capa de veludo debruada de cetín, un pouco salpicada de chuvia. É tan negra que case parece absorber a luz do cuarto."
-  },
-  "hook": {
-   "name": "o colgadoiro",
-   "names": [
-    "colgadoiro",
-    "o colgadoiro",
-    "o gancho"
-   ],
-   "here": "Hai un pequeno colgadoiro de latón aparafusado á parede.",
-   "description": "Só un pequeno colgadoiro de latón aparafusado á parede."
-  },
-  "hung": {
-   "name": "a capa no colgadoiro",
-   "names": [
-    "a capa no colgadoiro"
-   ],
-   "here": "A túa capa de veludo colga do colgadoiro.",
-   "description": "A túa capa de veludo colga do colgadoiro e absorbe a luz en silencio."
-  },
-  "message": {
-   "name": "a mensaxe",
-   "names": [
-    "mensaxe",
-    "a mensaxe",
-    "o serrín",
-    "serrín",
-    "o chan"
-   ],
-   "here": "Semella que hai unha especie de mensaxe garabatada no serrín do chan.",
-   "description": "Palabras escritas no serrín."
-  }
- },
- "exits": {
-  "foyer.cloakroom": {
-   "names": [
-    "oeste",
-    "cara ao oeste"
-   ],
-   "here": "Unha porta leva ao oeste, ao gardarroupa."
-  },
-  "foyer.bar": {
-   "names": [
-    "sur",
-    "cara ao sur"
-   ],
-   "here": "Unha porta leva ao sur, ao bar."
-  },
-  "foyer.street": {
-   "names": [
-    "norte",
-    "cara ao norte",
-    "fóra",
-    "a entrada"
-   ],
-   "here": "A entrada desde a rúa está ao norte."
-  },
-  "cloakroom.foyer": {
-   "names": [
-    "leste",
-    "cara ao leste",
-    "atrás"
-   ],
-   "here": "O camiño de volta ao vestíbulo está ao leste."
-  },
-  "bar.foyer": {
-   "names": [
-    "norte",
-    "cara ao norte",
-    "atrás"
-   ],
-   "here": "O vestíbulo queda ao norte."
-  }
- },
- "flags": {},
- "say": {
-  "street_shut": "Acabas de chegar e, ademais, o tempo fóra parece empeorar.",
-  "bar_dark": "Aí dentro está escuro coma a boca do lobo. Só tropezarías na escuridade e poderías estragar algo.",
-  "cloak_hung": "Colgas a capa de veludo no colgadoiro. Axiña todo o teatro parece un pouco máis luminoso.",
-  "cloak_where": "Este non é sitio para deixar tirada unha capa tan fina.",
-  "message_read": "A mensaxe, escrita con coidado no serrín, di…",
-  "hint_dark": "A escuridade parece pegarse á túa capa.",
-  "hint_hang": "Hai algún sitio onde deixar unha capa?",
-  "hint_hook": "No gardarroupa, di: colga a capa no colgadoiro.",
-  "hint_bar": "Agora vai ao bar e le a mensaxe no serrín."
- }
+ "room.foyer.name": "o vestíbulo",
+ "room.foyer.names": [
+  "vestíbulo",
+  "o vestíbulo",
+  "o vestíbulo da ópera",
+  "o salón"
+ ],
+ "room.foyer.description": "Un salón amplo, espléndidamente decorado en vermello e ouro, con lámpadas de araña relucentes enriba de ti.",
+ "room.cloakroom.name": "o gardarroupa",
+ "room.cloakroom.names": [
+  "gardarroupa",
+  "o gardarroupa"
+ ],
+ "room.cloakroom.description": "As paredes deste cuartiño estiveron cheas de colgadoiros, pero agora só queda un.",
+ "room.bar.name": "o bar",
+ "room.bar.names": [
+  "bar",
+  "o bar"
+ ],
+ "room.bar.description": "O bar, moito máis tosco do que agardarías tras o esplendor do vestíbulo.",
+ "room.street.name": "a rúa",
+ "room.street.names": [
+  "rúa"
+ ],
+ "room.street.description": "A rúa chuviosa.",
+ "room.end.name": "o final",
+ "room.end.names": [
+  "final"
+ ],
+ "room.end.description": "Fin.",
+ "item.cloak.name": "a capa",
+ "item.cloak.names": [
+  "capa",
+  "a capa",
+  "a capa de veludo",
+  "a miña capa"
+ ],
+ "item.cloak.description": "Unha bonita capa de veludo debruada de cetín, un pouco salpicada de chuvia. É tan negra que case parece absorber a luz do cuarto.",
+ "item.hook.name": "o colgadoiro",
+ "item.hook.names": [
+  "colgadoiro",
+  "o colgadoiro",
+  "o gancho"
+ ],
+ "item.hook.here": "Hai un pequeno colgadoiro de latón aparafusado á parede.",
+ "item.hook.description": "Só un pequeno colgadoiro de latón aparafusado á parede.",
+ "item.hung.name": "a capa no colgadoiro",
+ "item.hung.names": [
+  "a capa no colgadoiro"
+ ],
+ "item.hung.here": "A túa capa de veludo colga do colgadoiro.",
+ "item.hung.description": "A túa capa de veludo colga do colgadoiro e absorbe a luz en silencio.",
+ "item.message.name": "a mensaxe",
+ "item.message.names": [
+  "mensaxe",
+  "a mensaxe",
+  "o serrín",
+  "serrín",
+  "o chan"
+ ],
+ "item.message.here": "Semella que hai unha especie de mensaxe garabatada no serrín do chan.",
+ "item.message.description": "Palabras escritas no serrín.",
+ "exit.foyer.cloakroom.names": [
+  "oeste",
+  "cara ao oeste"
+ ],
+ "exit.foyer.cloakroom.here": "Unha porta leva ao oeste, ao gardarroupa.",
+ "exit.foyer.bar.names": [
+  "sur",
+  "cara ao sur"
+ ],
+ "exit.foyer.bar.here": "Unha porta leva ao sur, ao bar.",
+ "exit.foyer.street.names": [
+  "norte",
+  "cara ao norte",
+  "fóra",
+  "a entrada"
+ ],
+ "exit.foyer.street.here": "A entrada desde a rúa está ao norte.",
+ "exit.cloakroom.foyer.names": [
+  "leste",
+  "cara ao leste",
+  "atrás"
+ ],
+ "exit.cloakroom.foyer.here": "O camiño de volta ao vestíbulo está ao leste.",
+ "exit.bar.foyer.names": [
+  "norte",
+  "cara ao norte",
+  "atrás"
+ ],
+ "exit.bar.foyer.here": "O vestíbulo queda ao norte.",
+ "say.street_shut": "Acabas de chegar e, ademais, o tempo fóra parece empeorar.",
+ "say.bar_dark": "Aí dentro está escuro coma a boca do lobo. Só tropezarías na escuridade e poderías estragar algo.",
+ "say.cloak_hung": "Colgas a capa de veludo no colgadoiro. Axiña todo o teatro parece un pouco máis luminoso.",
+ "say.cloak_where": "Este non é sitio para deixar tirada unha capa tan fina.",
+ "say.message_read": "A mensaxe, escrita con coidado no serrín, di…",
+ "say.hint_dark": "A escuridade parece pegarse á túa capa.",
+ "say.hint_hang": "Hai algún sitio onde deixar unha capa?",
+ "say.hint_hook": "No gardarroupa, di: colga a capa no colgadoiro.",
+ "say.hint_bar": "Agora vai ao bar e le a mensaxe no serrín."
 }
