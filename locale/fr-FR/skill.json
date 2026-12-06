@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-cloak-of-darkness.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness",
+  "package_name": "ovos-adventure-plugin-cloak-of-darkness",
+  "pip_spec": "ovos-adventure-plugin-cloak-of-darkness",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "La cape des ténèbres",
+  "description": "Une toute petite aventure dans un opéra – le premier exemple classique de fiction interactive, d'après Cloak of Darkness de Roger Firth.",
+  "examples": [
+    "joue à La cape des ténèbres",
+    "va vers l'ouest",
+    "accroche la cape à la patère",
+    "va vers l'est",
+    "aide"
+  ],
+  "tags": [
+    "emkay",
+    "aventure",
+    "jeu"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

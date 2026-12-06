@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-cloak-of-darkness.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness",
+  "package_name": "ovos-adventure-plugin-cloak-of-darkness",
+  "pip_spec": "ovos-adventure-plugin-cloak-of-darkness",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Mørkets kappe",
+  "description": "Et bitte lite eventyr i et operahus – det klassiske første eksempelet på interaktiv fiksjon, etter Roger Firths Cloak of Darkness.",
+  "examples": [
+    "spill Mørkets kappe",
+    "gå vest",
+    "heng kappen på knaggen",
+    "gå øst",
+    "hjelp"
+  ],
+  "tags": [
+    "emkay",
+    "eventyr",
+    "spill"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

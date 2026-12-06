@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-cloak-of-darkness.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness",
+  "package_name": "ovos-adventure-plugin-cloak-of-darkness",
+  "pip_spec": "ovos-adventure-plugin-cloak-of-darkness",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Der Mantel der Dunkelheit",
+  "description": "Ein winziges Abenteuer in einem Opernhaus – das klassische erste Beispiel für interaktive Fiktion, nach Roger Firths Cloak of Darkness.",
+  "examples": [
+    "spiel Der Mantel der Dunkelheit",
+    "geh nach westen",
+    "häng den mantel an den haken",
+    "geh nach osten",
+    "Hilfe"
+  ],
+  "tags": [
+    "emkay",
+    "abenteuer",
+    "spiel"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-cloak-of-darkness.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness",
+  "package_name": "ovos-adventure-plugin-cloak-of-darkness",
+  "pip_spec": "ovos-adventure-plugin-cloak-of-darkness",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Iluntasunaren kapa",
+  "description": "Opera antzoki bateko abentura txiki-txiki bat: fikzio interaktiboaren lehen adibide klasikoa, Roger Firthen Cloak of Darkness-en arabera.",
+  "examples": [
+    "jolastu Iluntasunaren kapa",
+    "joan mendebaldera",
+    "zintzilikatu kapa esekigailuan",
+    "joan ekialdera",
+    "laguntza"
+  ],
+  "tags": [
+    "emkay",
+    "abentura",
+    "jokoa"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

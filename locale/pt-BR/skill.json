@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-cloak-of-darkness.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness",
+  "package_name": "ovos-adventure-plugin-cloak-of-darkness",
+  "pip_spec": "ovos-adventure-plugin-cloak-of-darkness",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "A capa da escuridão",
+  "description": "Uma aventura minúscula em um teatro de ópera – o primeiro exemplo clássico de ficção interativa, segundo Cloak of Darkness de Roger Firth.",
+  "examples": [
+    "jogar A capa da escuridão",
+    "vá para oeste",
+    "pendure a capa no gancho",
+    "vá para leste",
+    "ajuda"
+  ],
+  "tags": [
+    "emkay",
+    "aventura",
+    "jogo"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

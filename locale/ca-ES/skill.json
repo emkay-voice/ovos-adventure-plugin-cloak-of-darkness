@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-cloak-of-darkness.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness",
+  "package_name": "ovos-adventure-plugin-cloak-of-darkness",
+  "pip_spec": "ovos-adventure-plugin-cloak-of-darkness",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "La capa de foscor",
+  "description": "Una aventura petitona en un teatre de l'òpera: el primer exemple clàssic de ficció interactiva, segons Cloak of Darkness de Roger Firth.",
+  "examples": [
+    "juga a La capa de foscor",
+    "ves cap a l'oest",
+    "penja la capa al penjador",
+    "ves cap a l'est",
+    "ajuda"
+  ],
+  "tags": [
+    "emkay",
+    "aventura",
+    "joc"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}
