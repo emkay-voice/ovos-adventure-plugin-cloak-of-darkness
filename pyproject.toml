@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-adventure-plugin-cloak-of-darkness"
-version = "0.1.0a3"
+version = "0.1.0"
 description = "Cloak of Darkness: the classic little adventure in an opera house, for ovos-skill-adventure - and an example to make your own from. After Roger Firth. Made for Emkay."
 readme = "README.md"
 license = {text = "Apache-2.0"}
@@ -18,7 +18,7 @@ classifiers = [
     "Programming Language :: Python :: 3",
     "Topic :: Games/Entertainment",
 ]
-dependencies = ["ovos-skill-adventure>=0.1.0a9"]
+dependencies = ["ovos-skill-adventure>=0.1.0"]
 
 [project.optional-dependencies]
 test = ["pytest"]
