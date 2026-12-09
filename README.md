@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#5B1A3A' width='50' height='50' style='vertical-align:bottom'/> Cloak of Darkness
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness/main/icon.png' card_color='#5B1A3A' width='50' height='50' style='vertical-align:bottom'/> Cloak of Darkness
 
 **The classic little adventure in an opera house – and the example to make your own from.** A voice
 adventure for [ovos-skill-adventure](https://github.com/emkay-voice/ovos-skill-adventure). Made for
